@@ -25,11 +25,11 @@ Tiga produk, sesuai jenis faskes.
 3. **Integrasi SATUSEHAT dan BPJS.** V-Claim, Antrean Online, dan Mobile JKN tersambung ke sistem Anda.
 4. **Pelatihan dan pendampingan.** Pelatihan staf per unit, lalu dukungan setelah sistem berjalan.
 
-## Sudah berjalan di 12 faskes
+## Sudah berjalan di 16 faskes
 
-| **12** fasilitas kesehatan | **4** provinsi | **3** produk |
+| **16** fasilitas kesehatan | **6** provinsi | **3** produk |
 |---|---|---|
-| 5 rumah sakit, 7 klinik | Sulawesi Selatan, Sulawesi Tenggara, Maluku, Jawa Barat | Cappucino, SyncMed, CREMA |
+| 8 rumah sakit, 8 klinik | Sulawesi Selatan, Sulawesi Barat, Sulawesi Tenggara, Maluku, Jawa Barat, Jawa Timur | Cappucino, SyncMed, CREMA |
 
 ## Interoperabilitas
 
